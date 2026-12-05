@@ -1,10 +1,57 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.03",
-  "dateReleased": "2026-12-03T17:50:29.3601Z",
-  "totalInCatalog": 1811,
+  "catalogVersion": "2026.12.04",
+  "dateReleased": "2026-12-04T18:49:17.5459Z",
+  "totalInCatalog": 1814,
   "items": [
+    {
+      "cveID": "CVE-2026-139934",
+      "vendorProject": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-04",
+      "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-863"
+      ],
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+        "https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478",
+        "https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-80326",
+      "vendorProject": "Ping Identity",
+      "product": "PingIDM",
+      "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "dateAdded": "2026-12-04",
+      "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-281"
+      ],
+      "links": [
+        "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-80325",
+      "vendorProject": "Ping Identity",
+      "product": "PingIDM",
+      "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "dateAdded": "2026-12-04",
+      "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-732"
+      ],
+      "links": [
+        "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+      ]
+    },
     {
       "cveID": "CVE-2026-87887",
       "vendorProject": "Acronis",
@@ -667,23 +714,6 @@
       ],
       "links": [
         "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014"
-      ]
-    },
-    {
-      "cveID": "CVE-2024-27834",
-      "vendorProject": "Apple",
-      "product": "Multiple Products",
-      "vulnerabilityName": "Apple Multiple Products Improper Authentication Vulnerability",
-      "dateAdded": "2026-11-04",
-      "shortDescription": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-287"
-      ],
-      "links": [
-        "https://support.apple.com/en-us/120896",
-        "https://support.apple.com/en-us/120898",
-        "https://support.apple.com/en-us/120901"
       ]
     }
   ]
