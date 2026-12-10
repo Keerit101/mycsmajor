@@ -1,10 +1,100 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.08",
-  "dateReleased": "2026-12-08T17:37:16.9325Z",
-  "totalInCatalog": 1815,
+  "catalogVersion": "2026.12.09",
+  "dateReleased": "2026-12-09T20:16:27.4496Z",
+  "totalInCatalog": 1821,
   "items": [
+    {
+      "cveID": "CVE-2026-145717",
+      "vendorProject": "F5",
+      "product": "BIG-IP APM",
+      "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "dateAdded": "2026-12-09",
+      "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-95"
+      ],
+      "links": [
+        "https://my.f5.com/manage/s/article/K000163963"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-144435",
+      "vendorProject": "F5",
+      "product": "AI Guardrails and Red Team",
+      "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-09",
+      "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-918"
+      ],
+      "links": [
+        "https://my.f5.com/manage/s/article/K000163962"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-142748",
+      "vendorProject": "Microsoft",
+      "product": ".NET Framework",
+      "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+      "dateAdded": "2026-12-09",
+      "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-94"
+      ],
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-131530",
+      "vendorProject": "Cisco",
+      "product": "Secure Email Gateway",
+      "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "dateAdded": "2026-12-09",
+      "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-95"
+      ],
+      "links": [
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-52910",
+      "vendorProject": "Linux",
+      "product": "Kernel",
+      "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-362"
+      ],
+      "links": [
+        "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-23871",
+      "vendorProject": "Meta Platforms",
+      "product": "WhatsApp",
+      "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-20"
+      ],
+      "links": [
+        "https://www.whatsapp.com/security/advisories/2026"
+      ]
+    },
     {
       "cveID": "CVE-2026-145693",
       "vendorProject": "Microsoft",
@@ -18,7 +108,7 @@
       ],
       "links": [
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-        "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com"
+        "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
       ]
     },
     {
@@ -649,72 +739,6 @@
       ],
       "links": [
         "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-123218",
-      "vendorProject": "IBM",
-      "product": "Aspera Faspex",
-      "vulnerabilityName": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-11-09",
-      "shortDescription": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-863"
-      ],
-      "links": [
-        "https://www.ibm.com/support/pages/node/7295921"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-123158",
-      "vendorProject": "OpenBSD",
-      "product": "OpenSSH",
-      "vulnerabilityName": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-      "dateAdded": "2026-11-09",
-      "shortDescription": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-394"
-      ],
-      "links": [
-        "https://www.openssh.org/releasenotes.html",
-        "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/",
-        "https://github.com/openssh/openssh-portable/commit/4353fdc43ef646c43a8dda7025cc1a898caf1482"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-116779",
-      "vendorProject": "SignalWire",
-      "product": "FreeSwitch",
-      "vulnerabilityName": "SignalWire FreeSwitch Code Injection Vulnerability",
-      "dateAdded": "2026-11-09",
-      "shortDescription": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-77",
-        "CWE-78",
-        "CWE-749"
-      ],
-      "links": [
-        "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-102895",
-      "vendorProject": "GPUStack",
-      "product": "GPUStack",
-      "vulnerabilityName": "GPUStack Improper Authentication Vulnerability",
-      "dateAdded": "2026-11-09",
-      "shortDescription": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-287",
-        "CWE-290",
-        "CWE-346"
-      ],
-      "links": [
-        "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr"
       ]
     }
   ]
