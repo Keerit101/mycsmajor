@@ -1,10 +1,57 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.16",
-  "dateReleased": "2026-12-16T20:17:57.528Z",
-  "totalInCatalog": 1850,
+  "catalogVersion": "2026.12.17",
+  "dateReleased": "2026-12-17T20:04:47.4534Z",
+  "totalInCatalog": 1853,
   "items": [
+    {
+      "cveID": "CVE-2026-154269",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-862"
+      ],
+      "links": [
+        "https://www.drupal.org/sa-core-2026-020"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-151754",
+      "vendorProject": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-78",
+        "CWE-306"
+      ],
+      "links": [
+        "https://trust.barracuda.com/security/cve-2026-151754"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-133146",
+      "vendorProject": "Ping Identity",
+      "product": "PingAM",
+      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "dateAdded": "2026-12-17",
+      "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-184"
+      ],
+      "links": [
+        "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+        "https://product-downloads.pingidentity.com/browse/am/all/productId:am"
+      ]
+    },
     {
       "cveID": "CVE-2026-145705",
       "vendorProject": "Microsoft",
@@ -878,52 +925,6 @@
       ],
       "links": [
         "https://www.drupal.org/sa-core-2026-017"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-131914",
-      "vendorProject": "Idunno",
-      "product": "AntiCsrf",
-      "vulnerabilityName": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-11-24",
-      "shortDescription": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-502"
-      ],
-      "links": [
-        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-134624",
-      "vendorProject": "N-able",
-      "product": "MailAssure",
-      "vulnerabilityName": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-      "dateAdded": "2026-11-23",
-      "shortDescription": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-918"
-      ],
-      "links": [
-        "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-133968",
-      "vendorProject": "Project MONAI",
-      "product": "MONAI Label",
-      "vulnerabilityName": "Project MONAI MONAI Label Path Traversal Vulnerability",
-      "dateAdded": "2026-11-23",
-      "shortDescription": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-24"
-      ],
-      "links": [
-        "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
-        "https://github.com/Project-MONAI/MONAILabel/pull/1915"
       ]
     }
   ]
