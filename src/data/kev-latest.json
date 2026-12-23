@@ -1,10 +1,40 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.18",
-  "dateReleased": "2026-12-18T19:46:51.5617Z",
-  "totalInCatalog": 1861,
+  "catalogVersion": "2026.12.22",
+  "dateReleased": "2026-12-22T17:44:22.387Z",
+  "totalInCatalog": 1863,
   "items": [
+    {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-89"
+      ],
+      "links": [
+        "https://support.apple.com/en-us/150281"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-470"
+      ],
+      "links": [
+        "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+      ]
+    },
     {
       "cveID": "CVE-2026-155117",
       "vendorProject": "Mitel",
@@ -71,7 +101,7 @@
       "product": "Acronis Backup",
       "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
       "dateAdded": "2026-12-18",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "knownRansomwareCampaignUse": "Unknown",
       "cwes": [
         "CWE-863"
@@ -891,36 +921,6 @@
       "knownRansomwareCampaignUse": "Unknown",
       "cwes": [
         "CWE-636"
-      ],
-      "links": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-133323",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-11-25",
-      "shortDescription": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-78"
-      ],
-      "links": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-133311",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Weak Authentication Vulnerability",
-      "dateAdded": "2026-11-25",
-      "shortDescription": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-1390"
       ],
       "links": [
         "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
