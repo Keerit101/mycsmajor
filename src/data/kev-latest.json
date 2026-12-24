@@ -1,10 +1,72 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.22",
-  "dateReleased": "2026-12-22T17:44:22.387Z",
-  "totalInCatalog": 1863,
+  "catalogVersion": "2026.12.23",
+  "dateReleased": "2026-12-23T17:48:01.4745Z",
+  "totalInCatalog": 1867,
   "items": [
+    {
+      "cveID": "CVE-2026-156442",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-89"
+      ],
+      "links": [
+        "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+        "https://www.squarebox.com/download/ServerReleaseNotes.html"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-156441",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-306"
+      ],
+      "links": [
+        "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+        "https://www.squarebox.com/download/ServerReleaseNotes.html"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-144980",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-203"
+      ],
+      "links": [
+        "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-78"
+      ],
+      "links": [
+        "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
+      ]
+    },
     {
       "cveID": "CVE-2026-145459",
       "vendorProject": "Apple",
@@ -859,71 +921,6 @@
       ],
       "links": [
         "https://www.drupal.org/sa-core-2026-019"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-129243",
-      "vendorProject": "OSGeo",
-      "product": "GeoServer",
-      "vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-11-27",
-      "shortDescription": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-863"
-      ],
-      "links": [
-        "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-120705",
-      "vendorProject": "OSGeo",
-      "product": "GeoServer",
-      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
-      "dateAdded": "2026-11-27",
-      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-91",
-        "CWE-611",
-        "CWE-918"
-      ],
-      "links": [
-        "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-133469",
-      "vendorProject": "Vates",
-      "product": "Xen Orchestra",
-      "vulnerabilityName": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-      "dateAdded": "2026-11-25",
-      "shortDescription": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-287",
-        "CWE-1287"
-      ],
-      "links": [
-        "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-133324",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "dateAdded": "2026-11-25",
-      "shortDescription": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-636"
-      ],
-      "links": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
       ]
     }
   ]
