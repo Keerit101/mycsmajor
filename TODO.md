@@ -1,5 +1,23 @@
 # TODO: things that need you
 
+## Where things stand (25 December 2026)
+
+- **All seven books are finished.** The PDFs (and EPUBs) are in the project
+  folder, `mycsmajor/paid-books/`. They are deliberately not in this public repo.
+- **The site is ready to sell.** The only missing pieces are the Stripe and
+  Vercel steps under "Selling the books with Stripe" below.
+- When you upload to Vercel Blob, the `BOOK_FILES` keys must be these slugs:
+
+  | `BOOK_FILES` key | File to upload |
+  |---|---|
+  | `python-book` | `python-book.pdf` |
+  | `java` | `java-after-python.pdf` |
+  | `c-and-memory` | `c-and-memory.pdf` |
+  | `data-structures` | `data-structures.pdf` |
+  | `discrete-math` | `discrete-math.pdf` |
+  | `security-basics` | `security-basics.pdf` |
+  | `toolkit` | `toolkit.pdf` |
+
 ## Before launch
 
 - [ ] **Domain.** Register or confirm `mycsmajor.com`, then add it in Vercel under **Project > Settings > Domains** and set the DNS records Vercel gives you. If the final domain is different, change `SITE` in `vite.config.js` and the sitemap line in `public/robots.txt`.

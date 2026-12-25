@@ -180,7 +180,7 @@ export const books = [
     course: null,
     price: 14,
     checkoutUrl: '', // TODO(payments): checkout URL for the security book
-    formats: 'Personal PDF, 12 chapters, lab exercises you can run locally',
+    formats: 'Personal PDF, 12 chapters, 37 practice problems with solutions, every example run locally',
     chapters: [
       { title: 'How attacks actually start', desc: 'Trust boundaries, attack surface, and thinking like the person testing your code.', slug: 'how-attacks-start', free: true },
       { title: 'Passwords done properly', desc: 'Hashing, salting, why fast hashes lose, and the five lines that get it right.', slug: 'passwords', free: true },
@@ -206,7 +206,7 @@ export const books = [
     course: null,
     price: 10,
     checkoutUrl: '', // TODO(payments): checkout URL for the toolkit book
-    formats: 'Personal PDF, 11 chapters, plus a printable command sheet',
+    formats: 'Personal PDF, 11 chapters, 33 practice problems with solutions, every command run in a real shell',
     chapters: [
       { title: 'The twelve commands you need', desc: 'Move around, find things and read files without touching the mouse.', slug: 'twelve-commands', free: true },
       { title: 'Git without panic', desc: 'Commits, branches, and what to do when Git says something frightening.', slug: 'git-without-panic', free: true },
