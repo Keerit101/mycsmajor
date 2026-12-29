@@ -1,10 +1,57 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.23",
-  "dateReleased": "2026-12-23T17:48:01.4745Z",
-  "totalInCatalog": 1867,
+  "catalogVersion": "2026.12.28",
+  "dateReleased": "2026-12-28T18:50:03.3861Z",
+  "totalInCatalog": 1870,
   "items": [
+    {
+      "cveID": "CVE-2026-155261",
+      "vendorProject": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-306",
+        "CWE-441"
+      ],
+      "links": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-152654",
+      "vendorProject": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-28",
+      "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-288"
+      ],
+      "links": [
+        "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-139968",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+      "dateAdded": "2026-12-28",
+      "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-94"
+      ],
+      "links": [
+        "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ]
+    },
     {
       "cveID": "CVE-2026-156442",
       "vendorProject": "Quantum",
@@ -876,51 +923,6 @@
       ],
       "links": [
         "https://security-advisory.acronis.com/advisories/SEC-12645"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-125160",
-      "vendorProject": "TYPO3",
-      "product": "TYPO3 CMS",
-      "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
-      "dateAdded": "2026-11-30",
-      "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-209"
-      ],
-      "links": [
-        "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-61500",
-      "vendorProject": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "dateAdded": "2026-11-30",
-      "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-338"
-      ],
-      "links": [
-        "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-136716",
-      "vendorProject": "Drupal",
-      "product": "Core",
-      "vulnerabilityName": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "dateAdded": "2026-11-27",
-      "shortDescription": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-754"
-      ],
-      "links": [
-        "https://www.drupal.org/sa-core-2026-019"
       ]
     }
   ]
