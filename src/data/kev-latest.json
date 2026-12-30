@@ -1,10 +1,75 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.28",
-  "dateReleased": "2026-12-28T18:50:03.3861Z",
-  "totalInCatalog": 1870,
+  "catalogVersion": "2026.12.29",
+  "dateReleased": "2026-12-29T17:48:43.0698Z",
+  "totalInCatalog": 1874,
   "items": [
+    {
+      "cveID": "CVE-2026-161211",
+      "vendorProject": "Validator",
+      "product": "Nu.Validator",
+      "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-73",
+        "CWE-94"
+      ],
+      "links": [
+        "https://github.com/validator/validator/releases/tag/26.12.22",
+        "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-149358",
+      "vendorProject": "CAREL",
+      "product": "boss Supervisors",
+      "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-1391"
+      ],
+      "links": [
+        "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-52728",
+      "vendorProject": "pluginsGLPI",
+      "product": "GenericObject",
+      "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-78",
+        "CWE-94"
+      ],
+      "links": [
+        "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+      ]
+    },
+    {
+      "cveID": "CVE-2020-15175",
+      "vendorProject": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-552"
+      ],
+      "links": [
+        "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+        "https://www.glpi-project.org/en/glpi-9-5-2",
+        "https://github.com/glpi-project/glpi/security"
+      ]
+    },
     {
       "cveID": "CVE-2026-155261",
       "vendorProject": "Rocket Software",
@@ -860,69 +925,6 @@
       ],
       "links": [
         "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-23871",
-      "vendorProject": "Meta Platforms",
-      "product": "WhatsApp",
-      "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "dateAdded": "2026-12-09",
-      "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-20"
-      ],
-      "links": [
-        "https://www.whatsapp.com/security/advisories/2026"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-145693",
-      "vendorProject": "Microsoft",
-      "product": "Exchange Server",
-      "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "dateAdded": "2026-12-07",
-      "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-79"
-      ],
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-        "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-139934",
-      "vendorProject": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-04",
-      "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-863"
-      ],
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-        "https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478",
-        "https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal"
-      ]
-    },
-    {
-      "cveID": "CVE-2026-87887",
-      "vendorProject": "Acronis",
-      "product": "Acronis Backup",
-      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-03",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "cwes": [
-        "CWE-863"
-      ],
-      "links": [
-        "https://security-advisory.acronis.com/advisories/SEC-12645"
       ]
     }
   ]
